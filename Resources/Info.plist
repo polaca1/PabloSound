@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>es</string>
+	<key>CFBundleDisplayName</key>
+	<string>Pablo Sound</string>
+	<key>CFBundleExecutable</key>
+	<string>PabloSound</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.pabloapps.sound</string>
+	<key>CFBundleName</key>
+	<string>Pablo Sound</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.6.12</string>
+	<key>CFBundleVersion</key>
+	<string>20</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSUIElement</key>
+	<false/>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Pablo Sound distribuye el sonido estéreo entre dos altavoces conectados localmente a tu Mac. No graba audio ni lo envía por la red.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Pablo Sound usa el micrófono solo al iniciar una calibración opcional, para comparar el volumen de los dos altavoces. No conserva ni envía grabaciones.</string>
+</dict>
+</plist>
